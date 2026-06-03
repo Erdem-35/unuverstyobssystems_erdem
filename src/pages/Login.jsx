@@ -125,7 +125,12 @@ const Login = () => {
         transition={{ duration: 0.8 }}
       >
         <div className="login-left-bg">
-          <img src="/login-hero.png" alt="" className="login-hero-img" aria-hidden="true" />
+          <div className="login-hero-visual" aria-hidden="true">
+            <div className="hero-grid" />
+            <div className="hero-orb hero-orb-1" />
+            <div className="hero-orb hero-orb-2" />
+            <div className="hero-orb hero-orb-3" />
+          </div>
           <div className="login-left-overlay" />
         </div>
 
